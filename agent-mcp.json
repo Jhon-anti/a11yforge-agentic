@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "a11yforge_desk",
+  "front_man": "compliance_concierge",
+  "available": false,
+  "reason": "Static browser bundle; standalone CLI/MCP server is published separately as io.github.Jhon-anti/a11yforge."
+}

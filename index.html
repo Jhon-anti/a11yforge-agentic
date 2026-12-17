@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A11yForge Open Agentic Compliance Desk — WCAG 2.2 AA, EN 301 549 &amp; VPAT 2.5</title>
+  <meta name="description" content="Zero-key deterministic WCAG 2.2 AA, EN 301 549 (EAA), Ontario AODA, and VPAT 2.5 browser workbench + Neuro SAN Open Agentic Web network." />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="module" src="./app.js"></script>
+  <script type="module" src="./site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main workbench</a>
+
+  <div class="wrap">
+    <header class="site-header">
+      <div class="badge-row">
+        <span class="badge badge-primary">Open Agentic Web MVP Spec</span>
+        <span class="badge">Zero-Key Workbench + Optional BYOK</span>
+        <span class="badge" id="mcp-registry-ref">Official MCP: io.github.Jhon-anti/a11yforge (v1.1.0)</span>
+      </div>
+      <h1>A11yForge Open Agentic Compliance Desk</h1>
+      <p class="muted">
+        Browser-native WCAG 2.2 AA, European Accessibility Act (EN 301 549 v3.2.1), Ontario AODA, and VPAT 2.5 auditing workbench paired with a two-agent Neuro SAN browser network and public cross-origin action bridge.
+      </p>
+      <div class="link-bar">
+        <a id="cli-repo-link" href="https://github.com/Jhon-anti/a11yforge">A11yForge CLI &amp; MCP Server (MIT)</a>
+        <a id="commercial-packs-link" href="https://jhon-anti.github.io/a11yforge/#order-builder">Commercial Audit &amp; Fix Packs ($49–$129)</a>
+        <a href="https://jhon-anti.github.io/a11yforge/benchmark-2026.html">2026 Benchmark (103 Live Sites)</a>
+        <a id="partner-deadline-link" href="https://deadline-desk-agent.pages.dev/">Deadline Desk (Peer Agent Site)</a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <div class="grid-2">
+        <!-- Live HTML Compliance Auditor -->
+        <section class="card" aria-labelledby="auditor-heading">
+          <h2 id="auditor-heading">1. Live HTML &amp; WCAG 2.2 Markup Auditor</h2>
+          <p class="muted">
+            Inspect raw HTML deterministically inside your browser for missing alt attributes, unlabeled controls, viewport zoom locks, heading skips, contrast failures, sub-24px targets, and label-in-name mismatches. Workbench version: <strong id="workbench-version">0</strong>.
+          </p>
+
+          <div class="field">
+            <label for="preset-select">Load Verified Audit Preset</label>
+            <select id="preset-select" name="presetId">
+              <option value="ecommerce_cookie">E-Commerce Cookie Banner &amp; Hero</option>
+              <option value="student_lms">Student LMS Course Portal</option>
+              <option value="saas_checkout">SaaS Subscription Checkout Form</option>
+              <option value="overlay_trap">Widget Overlay Storefront DOM</option>
+            </select>
+          </div>
+          <div class="btn-row">
+            <button type="button" id="load-preset-btn" class="btn-secondary">Load Preset &amp; Audit</button>
+          </div>
+
+          <div class="field" style="margin-top: 14px;">
+            <label for="markup-input">HTML Snippet to Audit</label>
+            <textarea id="markup-input" name="html">&lt;!doctype html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="hero-banner"&gt;
+    &lt;img src="/hero-autumn.jpg"&gt;
+    &lt;h3&gt;Autumn Collection&lt;/h3&gt;
+    &lt;a href="/sale" style="color:#8a94a6;background:#ffffff;height:18px;display:inline-block" aria-label="Discover deals"&gt;Shop Now&lt;/a&gt;
+  &lt;/div&gt;
+  &lt;form action="/newsletter"&gt;&lt;input type="email" placeholder="Email"&gt;&lt;button style="height:20px;width:44px"&gt;OK&lt;/button&gt;&lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+          </div>
+          <div class="btn-row">
+            <button type="button" id="run-audit-btn">Run Deterministic Audit</button>
+          </div>
+          <div id="audit-error" class="status-box status-error" role="status" hidden></div>
+
+          <div class="kpi-grid">
+            <div class="kpi">
+              <div class="kpi-label">Compliance Score</div>
+              <div class="kpi-value" id="audit-score">—</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label">EAA Risk Level</div>
+              <div class="kpi-value" id="audit-risk">—</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label">Defects Found</div>
+              <div class="kpi-value" id="audit-violations-count">—</div>
+            </div>
+          </div>
+          <pre id="audit-findings-pre" class="code-output">Select a preset or click "Run Deterministic Audit" to inspect EN 301 549 &amp; WCAG 2.2 patches.</pre>
+        </section>
+
+        <!-- Contrast Solver & 103-Site Empirical Benchmark -->
+        <div>
+          <section class="card" aria-labelledby="contrast-heading">
+            <h2 id="contrast-heading">2. Hue-Preserving AA/AAA Contrast Solver</h2>
+            <p class="muted">
+              Computes exact WCAG relative luminance and shifts HSL lightness along the original brand hue until 4.5:1 (AA) or 7.0:1 (AAA) is met.
+            </p>
+            <div class="grid-2" style="margin-bottom: 0;">
+              <div class="field">
+                <label for="fg-hex-input">Foreground Hex</label>
+                <input id="fg-hex-input" type="text" value="#8a94a6" />
+              </div>
+              <div class="field">
+                <label for="bg-hex-input">Background Hex</label>
+                <input id="bg-hex-input" type="text" value="#ffffff" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="target-ratio-select">Minimum Target Ratio</label>
+              <select id="target-ratio-select">
+                <option value="4.5">4.5:1 (WCAG 2.2 AA Normal Text)</option>
+                <option value="7">7.0:1 (WCAG 2.2 AAA Enhanced)</option>
+                <option value="3">3.0:1 (UI / Large Text)</option>
+              </select>
+            </div>
+            <button type="button" id="solve-contrast-btn">Solve Accessible Hex</button>
+            <div id="contrast-error" class="status-box status-error" role="status" hidden></div>
+            <div id="contrast-summary" class="status-box">Click "Solve Accessible Hex" to compute exact ratio and patch.</div>
+            <div class="swatch-row">
+              <span id="contrast-swatch" class="swatch-sample">Sample AA/AAA Preview</span>
+            </div>
+            <pre id="contrast-css-pre" class="code-output">/* CSS patch preview appears here */</pre>
+          </section>
+
+          <section class="card" aria-labelledby="benchmark-heading">
+            <h2 id="benchmark-heading">3. 2026 Empirical Benchmark (103 Production Sites)</h2>
+            <p class="muted">
+              Compare anonymized WCAG 2.2 &amp; EN 301 549 failure rates across cohorts measured with headless Chromium, axe-core, and keyboard traversal probes.
+            </p>
+            <div class="field">
+              <label for="cohort-select">Industry / Overlay Cohort</label>
+              <select id="cohort-select">
+                <option value="all">All Production Sites (103)</option>
+                <option value="agencies">Web &amp; Digital Agencies (66)</option>
+                <option value="ecommerce">D2C E-Commerce Storefronts (23)</option>
+                <option value="saas">B2B SaaS &amp; Regulated Web Apps (14)</option>
+                <option value="overlays">Sites Running JS Overlays (14)</option>
+              </select>
+            </div>
+            <button type="button" id="filter-benchmark-btn">Inspect Cohort Metrics</button>
+            <div id="cohort-error" class="status-box status-error" role="status" hidden></div>
+            <div class="kpi-grid">
+              <div class="kpi">
+                <div class="kpi-label">Sites Audited</div>
+                <div class="kpi-value" id="benchmark-sites">103</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi-label">Median Score</div>
+                <div class="kpi-value" id="benchmark-median">54 / 100</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi-label">&lt;24px Target Fail</div>
+                <div class="kpi-value" id="benchmark-target-fail">90.3%</div>
+              </div>
+            </div>
+            <div id="benchmark-summary" class="status-box">103/103 unique sites failed at least one mechanical check (0 scored 90+); 1,117 undersized &lt;24px interactive targets measured uncapped.</div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Irreversible SHA-256 Compliance Dossier Sealer -->
+      <section class="card" aria-labelledby="seal-heading">
+        <h2 id="seal-heading">4. Seal Tamper-Evident VPAT 2.5 / EAA Compliance Dossier</h2>
+        <p class="muted">
+          Seals the current workbench audit with a Web Crypto SHA-256 receipt. Private reviewer notes remain local to your browser and are never shared with peer websites or sent in external network calls. Sealed receipts this session: <strong id="sealed-count">0</strong>.
+        </p>
+        <form id="seal-dossier-form">
+          <div class="grid-2" style="margin-bottom: 0;">
+            <div class="field">
+              <label for="org-name-input">Organization / Website Name</label>
+              <input id="org-name-input" name="organizationName" type="text" maxlength="80" placeholder="e.g. Acme EU Storefront" />
+            </div>
+            <div class="field">
+              <label for="standard-select">Compliance Standard</label>
+              <select id="standard-select" name="targetStandard">
+                <option value="EN_301_549_EAA">European Accessibility Act (EN 301 549 v3.2.1)</option>
+                <option value="WCAG_22_AA">W3C WCAG 2.2 Level AA</option>
+                <option value="ONTARIO_AODA">Ontario AODA (IASR O. Reg. 191/11)</option>
+                <option value="SECTION_508_VPAT25">Revised Section 508 / VPAT 2.5</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="internal-note-input">Private Local Reviewer Note (Optional, Stays Local)</label>
+            <input id="internal-note-input" name="internalNote" type="text" maxlength="160" placeholder="Optional private SLA or ticket note kept strictly browser-local" />
+          </div>
+          <button type="submit" id="seal-submit-btn">Seal SHA-256 Compliance Receipt</button>
+        </form>
+        <div id="seal-error" class="status-box status-error" role="status" hidden></div>
+        <div id="sealed-receipt-box" class="status-box status-ok" hidden></div>
+      </section>
+
+      <!-- Assistant Mount (agentify-website/templates/assistant-section.html) -->
+      <section id="assistant" class="card assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask A11yForge Compliance Desk</h2>
+        <p>Ask the two-agent network to audit pasted HTML markup, solve accessible contrast hex values, filter the 103-site 2026 accessibility benchmark, seal a SHA-256 compliance dossier receipt, or check upcoming grant/hackathon deadlines via Deadline Desk.</p>
+        <p class="assistant-note">Your messages and this page's non-private workbench data go to the LLM provider you choose in the settings below. You confirm sealing any dossier or contacting peer agent websites before anything runs.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use every audit and contrast tool directly above.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      A11yForge Open Agentic Compliance Desk · MIT Licensed · Maintained by Jhon (<a href="mailto:silvajhonpro1997@gmail.com">silvajhonpro1997@gmail.com</a>) · Built for the Worldwide Open Agentic Web.
+    </footer>
+  </div>
+</body>
+</html>

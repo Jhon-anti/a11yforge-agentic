@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "a11yforge_desk"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

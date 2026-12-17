@@ -1,0 +1,90 @@
+{
+  "brand": "A11yForge Compliance Desk",
+  "networks": [
+    {
+      "name": "a11yforge_desk",
+      "front_man": "compliance_concierge",
+      "hocon": "./a11yforge_desk.network.json",
+      "description": "Audit HTML against WCAG 2.2 AA & EN 301 549, solve accessible contrast colors, explore the 103-site 2026 benchmark, and seal SHA-256 compliance dossiers.",
+      "tags": [
+        "agentified-website",
+        "accessibility",
+        "wcag-2-2",
+        "en-301-549",
+        "compliance",
+        "open-agentic-web"
+      ],
+      "sample_queries": [
+        "Audit the current workbench preset and list each WCAG 2.2 & EN 301 549 patch.",
+        "What foreground hex passes 4.5:1 AA contrast for #8a94a6 on #ffffff?",
+        "How did sites running JS overlays perform in the 103-site 2026 benchmark?",
+        "Seal a SHA-256 EN 301 549 compliance dossier for Acme EU Storefront.",
+        "Ask Deadline Desk which AI or web hackathons close in the next four weeks.",
+        "Can you process a credit card payment for the $99 pack right here?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://deadline-desk-agent.pages.dev"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents, page-local actions, public read-only bridge actions, and the verified peer Deadline Desk origin in allowed_peers (after visitor consent)."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "a11yforge_desk",
+    "front_man": "compliance_concierge",
+    "available": false,
+    "reason": "Static browser bundle; standalone CLI/MCP server is published separately as io.github.Jhon-anti/a11yforge."
+  },
+  "theme": {
+    "primary": "#1d4ed8"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "a11yforge_desk",
+        "front_man": "compliance_concierge",
+        "aliases": [
+          "a11yforge_desk",
+          "compliance_concierge",
+          "A11yForge Compliance Desk"
+        ],
+        "url": "a11yforge_desk"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_desk_state",
+      "inspect_html_snippet",
+      "solve_color_contrast",
+      "query_benchmark_2026",
+      "load_workbench_preset",
+      "seal_compliance_dossier"
+    ]
+  }
+}

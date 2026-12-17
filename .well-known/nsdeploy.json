@@ -1,0 +1,19 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "a11yforge_desk",
+      "front_man": "compliance_concierge",
+      "aliases": [
+        "a11yforge_desk",
+        "compliance_concierge",
+        "A11yForge Compliance Desk"
+      ],
+      "url": "a11yforge_desk"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
